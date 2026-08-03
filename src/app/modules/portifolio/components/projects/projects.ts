@@ -53,7 +53,7 @@ export class Projects {
       ]
     },
     {
-      src: 'https://lista-de-tarefa-brown.vercel.app/',
+      src: 'assets/img/lista-de-tarefas.png',
       alt: 'imagem do logo da lista de tarefas',
       title:'Lista de tarefas',
       width: '100px',

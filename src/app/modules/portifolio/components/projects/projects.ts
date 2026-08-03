@@ -52,11 +52,25 @@ export class Projects {
         }
       ]
     },
+    {
+      src: 'https://lista-de-tarefa-brown.vercel.app/',
+      alt: 'imagem do logo da lista de tarefas',
+      title:'Lista de tarefas',
+      width: '100px',
+      height: '51px',
+      description: 'Este projeto é uma aplicação de lista de tarefas desenvolvida com Angular e Angular Material, criada com o objetivo de praticar o desenvolvimento de interfaces modernas e a implementação de funcionalidades comuns em aplicações de gerenciamento de tarefas. A aplicação permite adicionar, editar, concluir e remover tarefas de forma simples e intuitiva, proporcionando uma experiência de uso fluida e responsiva. Para garantir a persistência das informações sem a necessidade de um banco de dados, os dados são armazenados localmente no navegador por meio do Local Storage, permitindo que as tarefas permaneçam disponíveis mesmo após o usuário fechar ou atualizar a página. Durante o desenvolvimento, foram aplicados conceitos de componentização, gerenciamento de estado da interface, manipulação de eventos e boas práticas de desenvolvimento com Angular, além da utilização do Angular Material para oferecer uma interface consistente, acessível e alinhada aos princípios do Material Design.',
+      links: [
+        {
+          name: 'Conheça o site',
+          href: 'https://lista-de-tarefa-brown.vercel.app/'
+        }
+      ]
+    },
   ])
 
   public openDialog(data:IProjects){
     this.#dialog.open(DialogProjects, {
-      data, 
+      data,
       panelClass: EDialogPanelClass.PROJECTS
     })
   }
